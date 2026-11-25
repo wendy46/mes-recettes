@@ -12,6 +12,7 @@ const recipes = defineCollection({
     cook_time: z.string().optional(),
     notes: z.string().optional(),
     source: z.string().optional(),
+    tip: z.string().optional(),
     image: z.string().optional(),
     ingredients: z.array(z.string()),
     steps: z.array(z.string()),

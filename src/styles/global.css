@@ -708,6 +708,26 @@ main {
   flex-shrink: 0;
 }
 
+/* Short note shown above the ingredients (e.g. variations of the recipe). */
+.recipe-tip {
+  margin: 0 0 2rem;
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+  font-size: 0.95rem;
+}
+
+.recipe-tip strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--color-accent-dark);
+}
+
+.recipe-tip p {
+  margin: 0;
+}
+
 /* Detail page */
 .recipe-banner {
   border-radius: var(--radius-lg);
