@@ -10,7 +10,7 @@ cook_time: 7h
 notes: 'Source : Ottolenghi | Note : 5/5 | Temps de repos : 12h'
 source: 'Ottolenghi'
 ingredients:
-- I belle épaule d'agneau (2kg)
+- "1 belle épaule d'agneau (2kg)"
 - '2 citrons: 1 cas de zeste et 4 cas de jus'
 - 6 gousses d'ail, écrasées au presse-ail
 - 1 cas de paprika

@@ -15,7 +15,8 @@ ingredients:
 - 3g de poivre
 - 1 pointe de noix de muscade rapée
 - 1 pointe de 4 épices
-- 1 cac de sucre 10/16 cl Armagnac
+- "1 cac de sucre"
+- "10/16 cl d’Armagnac"
 steps:
 - Commencez par sortir le foie gras du réfrigérateur à l'avance pour le laisser reposer à température ambiante pendant au moins 30 minutes. Séparez ensuite les deux lobes de foie et ôtez les traces verdâtres (le fiel). Avec un couteau pointu, dégagez et passez deux doigts sous la veine principale. Tirez doucement pour faire venir les autres ramifications, ce qui peut morceler le foie dans le sens de la longueur.
 - Disposez les lobes dans le plat en les tassant bien. Assaisonnez avec la marinade. Laissez mariner 12 heures au frigo en prenant soin de les retourner 2 à 3 fois dans leur marinade.

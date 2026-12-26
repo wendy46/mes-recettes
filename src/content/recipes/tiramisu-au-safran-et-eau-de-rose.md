@@ -9,13 +9,15 @@ prep_time: '~ 30 min'
 notes: 'Source : [*https://mynameisyeh.com/mynameisyeh/2017/5/saffron-cardamom-and-rosewater-tiramisu*](https://mynameisyeh.com/mynameisyeh/2017/5/saffron-cardamom-and-rosewater-tiramisu) | Note : 5/5 | 25 min | Temps de repos : 12 h'
 source: 'https://mynameisyeh.com/mynameisyeh/2017/5/saffron-cardamom-and-rosewater-tiramisu'
 ingredients:
-- 2 paquets de boudoirs 6 gros oeufs
+- "2 paquets de boudoirs"
+- "6 gros oeufs"
 - 500g de mascarpone
 - Environ 70/100g de sucre
 - 1 cas d’eau de rose
 - 2 cas d’extrait de vanille
 - 300 ml de thé earl grey très fort
-- 1 pincée de safran PRESENTATION
+- "1 pincée de safran"
+- "PRESENTATION"
 - Pistaches concassées
 - Pétales de rose
 steps:

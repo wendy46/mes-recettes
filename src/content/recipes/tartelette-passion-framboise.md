@@ -18,7 +18,8 @@ ingredients:
 - 90 g de sucre en poudre
 - 65 g de beurre
 - 90 g d'œufs entiers
-- 1 feuille de gélatine 200 blooms (2 g) FINITION
+- "1 feuille de gélatine (200 blooms)"
+- "FINITION"
 - poudre de pistache
 - 100 g de noix de coco râpée
 steps:

@@ -14,7 +14,8 @@ ingredients:
 - 100g de sucre semoule
 - 100g de farine
 - 30 de matière grasse
-- ½ paquet de levure CRÈME MOKA
+- "½ paquet de levure"
+- "CRÈME MOKA"
 - 125g de beurre fin
 - 2 jaunes d’oeufs
 - Sucre glace

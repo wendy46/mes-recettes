@@ -16,7 +16,8 @@ ingredients:
 - ½ avocat
 - ¼ concombre
 - 1 carotte râpée finement
-- 1 cac de graines de sésame grillées SAUCE
+- "1 cac de graines de sésame grillées"
+- "SAUCE"
 - 3 cas de sauce soja sucrée
 - Le jus d’½ citron
 - 2 cas d’huile d’olive

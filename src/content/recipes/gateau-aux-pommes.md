@@ -15,7 +15,8 @@ ingredients:
 - 3 cuillères à  soupe de lait
 - 2 cuillères à  soupe d’huile
 - 1 oeuf entier
-- ½ paquet de levure CRÈME
+- "½ paquet de levure"
+- "CRÈME"
 - 80g  beurre fondu
 - 100g sucre
 - 1 oeuf

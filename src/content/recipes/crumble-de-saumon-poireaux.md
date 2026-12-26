@@ -11,11 +11,17 @@ notes: 'Source : lescroquesmadame (instagram) | Note : 4/5 | 15 min'
 source: 'lescroquesmadame (instagram)'
 ingredients:
 - 2 gros poireaux
-- 1 oignon jaune 4 tranches de saumon fumé 1 cas de crème végétale 1 cas d’huile d’olive
-- 1 cc de curry en poudre Sel et poivre CRUMBLE
+- "1 oignon jaune"
+- "4 tranches de saumon fumé"
+- "1 cas de crème végétale"
+- "1 cas d’huile d’olive"
+- "1 cc de curry en poudre"
+- "Sel et poivre"
+- "CRUMBLE"
 - 70g de farine
 - 40g de poudre d’amande
-- 30g de parmesan 1 poignée de flocons d’avoine
+- "30g de parmesan"
+- "1 poignée de flocons d’avoine"
 - 1 poignée de graines de courge
 - 2 cas d’huile de coco
 steps:

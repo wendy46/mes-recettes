@@ -11,9 +11,14 @@ notes: 'Source : lescroquesmadame (instagram) | Note : 4/5'
 source: 'lescroquesmadame (instagram)'
 ingredients:
 - 2 courgettes
-- 1 yaourt nature ou de la ricotta Moutarde à l'ancienne Feta Miel
+- "1 yaourt nature ou de la ricotta"
+- "Moutarde à l'ancienne"
+- "Feta"
+- "Miel"
 - 1 cas d’huile d’olive
-- Zaatar Sel et poivre PATE BRISEE
+- "Zaatar"
+- "Sel et poivre"
+- "PATE BRISEE"
 - 250g de farine
 - 8cl d’eau tiede
 - 8cl d’huile d’olive

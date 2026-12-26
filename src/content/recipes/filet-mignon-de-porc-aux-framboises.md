@@ -14,10 +14,12 @@ ingredients:
 - Huile de tournesol
 - 25g de beurre
 - 1 gousse d’ail
-- 1 petit oignon blanc SAUCE AUX FRAMBOISES
+- "1 petit oignon blanc"
+- "SAUCE AUX FRAMBOISES"
 - 150 g de framboises
-- 1 cc de sucre roux/cassonade 1 bâton de cannelle
-- 2/3 cas de vinaigre balsamique
+- "1 cc de sucre roux/cassonade"
+- "1 bâton de cannelle"
+- 2 à 3 cas de vinaigre balsamique
 - 1 pincée de  thym
 - Sel
 steps:

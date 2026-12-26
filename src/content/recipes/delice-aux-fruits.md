@@ -12,12 +12,13 @@ source: 'Marmiton'
 ingredients:
 - 2 oeufs
 - 60 g de sucre
-- 60 g de farine MOUSSES
+- "60 g de farine"
+- "MOUSSES"
 - 250 g de coulis framboise
 - 250 g de coulis de fruits de la passion et mangue
 - 5 feuilles de gélatine
-- 350 g de crème fraîche entière liquide DÉCOR
-- (Opt.)
+- "350 g de crème fraîche entière liquide"
+- "DÉCOR (optionnel) :"
 - 35 g de gelée de fruits rouges (groseilles, mûres, ou framboises fait parfaitement l'affaire)
 - 1/2 feuille de gélatine
 steps:

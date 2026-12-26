@@ -14,7 +14,7 @@ ingredients:
 - 1,5 courgettes
 - 2 càs de ricotta
 - 1 boule de mozzarella
-- Une dizaine de tranches de coppa
+- "10 tranches de coppa environ"
 - 1 càs de pesto (maison ou du commerce)
 - 150g de tomates cerises
 - Basilic

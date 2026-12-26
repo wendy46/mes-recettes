@@ -10,7 +10,7 @@ cook_time: '~ 1 h 30'
 notes: 'Source : boulangerienoel_lyon2 (Instagram). Crédit : damienpichon.'
 source: 'boulangerienoel_lyon2 (Instagram)'
 ingredients:
-- 'Appareil à flan vanille'
+- "Appareil à flan vanille :"
 - 750 g de lait entier
 - 250 g de crème liquide 35 % (1)
 - 1 gousse de vanille
@@ -19,14 +19,14 @@ ingredients:
 - 250 g de sucre semoule
 - 80 g de poudre à crème (ou maïzena)
 - 200 g de crème liquide 35 % (2)
-- 'Feuilletage inversé maison, détrempe'
+- "Feuilletage inversé maison, détrempe :"
 - 460 g de farine T55
 - 40 g de beurre fondu
 - 30 g de jaunes d'œufs
 - 16 g de sucre
 - 16 g de sel
 - 260 g de lait entier
-- 'Beurre manié'
+- "Beurre manié :"
 - 660 g de beurre de tourage
 - 330 g de farine T55
 steps:

@@ -12,11 +12,14 @@ source: 'annabel (Marie)'
 ingredients:
 - 500/600 g de filet de saumon
 - 2 oignons
-- 25 cl de crème liquide 2 cas d'huile d'olive
+- "25 cl de crème liquide"
+- "2 cas d'huile d'olive"
 - Une grosse poignée de basilic ciselé
 - 1 petite cas de persil ou de thym haché
 - 1 petite cas de vinaigre balsamique
-- 10 baies roses (facultatif)sel, poivre CRUMBLE
+- "10 baies roses (facultatif)"
+- "Sel, poivre"
+- "CRUMBLE"
 - 4 biscottes
 - 40 g de beurre mou
 steps:

@@ -1031,3 +1031,85 @@ main {
     box-shadow: none;
   }
 }
+
+/* Choix du nombre de personnes et copie de la liste */
+.ingredients-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.9rem;
+}
+
+.servings-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.servings-stepper span {
+  min-width: 7.5rem;
+  text-align: center;
+}
+
+.servings-stepper button {
+  width: 44px;
+  height: 40px;
+  border: 0;
+  background: none;
+  border-radius: 999px;
+  color: var(--color-accent-dark);
+  font: inherit;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.servings-stepper button:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.copy-btn {
+  height: 42px;
+  padding: 0 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.servings-note {
+  margin: 0 0 0.9rem;
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.servings-note button {
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--color-accent-dark);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.ingredients-list .ingredients-title {
+  list-style: none;
+  font-weight: 700;
+  margin-top: 0.8rem;
+}
+
+@media print {
+  .ingredients-tools,
+  .servings-note {
+    display: none !important;
+  }
+}

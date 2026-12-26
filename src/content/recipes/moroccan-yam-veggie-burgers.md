@@ -19,19 +19,22 @@ ingredients:
 - 3/4 cup rolled oats, ground into a flour (use gluten-free if necessary)
 - 1/2 tablespoon sesame oil
 - 1 tablespoon coconut aminos or low-sodium tamari
-- 1/2-3/4 teaspoon fine grain sea salt or pink Himalayan salt, to taste  Freshly ground black pepper, to taste
+- "1/2-3/4 teaspoon fine grain sea salt or pink Himalayan salt, to taste"
+- "Freshly ground black pepper, to taste"
 - 1 1/2 teaspoons chili powder
 - 1 teaspoon cumin
 - 1/2 teaspoon coriander
 - 1/4 teaspoon cinnamon
-- 1/4 teaspoon turmeric CILANTRO-LIME TAHINI SAUCE
+- "1/4 teaspoon turmeric"
+- "CILANTRO-LIME TAHINI SAUCE"
 - 1 small garlic clove, peeled
 - 2/3 cup fresh cilantro leaves
 - 1/4 cup extra virgin olive oil
 - 3 tablespoons fresh lime juice, or to taste
 - 2 tablespoons tahini
 - 2 tablespoons water
-- 1/2 teaspoon cuminsalt and pepper, to taste
+- "1/2 teaspoon cumin"
+- "Salt and pepper, to taste"
 steps:
 - 'FOR THE BURGERS: Preheat the oven to 350F. Line a large baking sheet with a piece of parchment paper.'
 - Peel the yam. Using the regular-sized grate hole, grate the yam until you have 1 1/2 lightly packed cups. I used the grater attachment disc in my food processor to save time (it takes less than 20 seconds). Place into large bowl.

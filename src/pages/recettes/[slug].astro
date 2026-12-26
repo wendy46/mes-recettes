@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getRecipeImage } from "../../utils/images";
 import { ICONS } from "../../lib/icons";
+import { isSectionTitle, parseServings } from "../../lib/scale";
 
 export async function getStaticPaths() {
   const recipes = await getCollection("recipes");
@@ -15,6 +16,7 @@ export async function getStaticPaths() {
 const { recipe } = Astro.props;
 const { title, category, servings, prep_time, cook_time, ingredients, steps, image, source, tip } = recipe.data;
 const imgSrc = getRecipeImage(recipe.slug, category, image);
+const portions = servings ? parseServings(servings) : null;
 ---
 
 <BaseLayout title={`${title} — Mes Recettes Bernon`}>
@@ -58,7 +60,7 @@ const imgSrc = getRecipeImage(recipe.slug, category, image);
     </p>
     <h1>{title}</h1>
     <div class="recipe-badges">
-      {servings && <span class="badge badge-outline">Pour {servings}</span>}
+      {servings && <span class="badge badge-outline" id="servings-badge">Pour {servings}</span>}
       {prep_time && <span class="badge badge-outline">Préparation : {prep_time}</span>}
       {cook_time && <span class="badge badge-outline">Cuisson : {cook_time}</span>}
     </div>
@@ -74,10 +76,28 @@ const imgSrc = getRecipeImage(recipe.slug, category, image);
   <div class="recipe-body">
     <section class="recipe-section" aria-labelledby="ingredients-heading">
       <h2 id="ingredients-heading">Ingrédients</h2>
+      <div class="ingredients-tools">
+        {portions && (
+          <div class="servings-stepper" data-base={portions.base} data-unit={portions.unit} data-original={servings}>
+            <button type="button" id="servings-minus" aria-label="Diminuer le nombre">−</button>
+            <span id="servings-value" aria-live="polite">{servings}</span>
+            <button type="button" id="servings-plus" aria-label="Augmenter le nombre">+</button>
+          </div>
+        )}
+        <button type="button" class="copy-btn" id="copy-ingredients">Copier la liste</button>
+      </div>
+      <p class="servings-note" id="servings-note" hidden>
+        Quantités recalculées (arrondies). Les temps de cuisson et la taille du moule ne changent pas.
+        <button type="button" id="servings-reset">Revenir à la recette d'origine</button>
+      </p>
       <ul class="ingredients-list">
-        {ingredients.map((ingredient) => (
-          <li>{ingredient}</li>
-        ))}
+        {ingredients.map((ingredient) =>
+          isSectionTitle(ingredient) ? (
+            <li class="ingredients-title">{ingredient.replace(/\*\*/g, "")}</li>
+          ) : (
+            <li data-ingredient={ingredient}>{ingredient}</li>
+          )
+        )}
       </ul>
     </section>
 
@@ -93,6 +113,67 @@ const imgSrc = getRecipeImage(recipe.slug, category, image);
 </BaseLayout>
 
 <script>
+  import { scaleText } from "../../lib/scale";
+
+  const ingredientItems = [...document.querySelectorAll<HTMLElement>("[data-ingredient]")];
+  const stepItems = [...document.querySelectorAll<HTMLElement>(".steps-list li")];
+  const originalSteps = stepItems.map((item) => item.textContent ?? "");
+  const stepper = document.querySelector<HTMLElement>(".servings-stepper");
+
+  if (stepper) {
+    const base = Number(stepper.dataset.base);
+    const unit = stepper.dataset.unit!;
+    const original = stepper.dataset.original!;
+    const value = document.getElementById("servings-value")!;
+    const badge = document.getElementById("servings-badge")!;
+    const note = document.getElementById("servings-note")!;
+    const minus = document.getElementById("servings-minus") as HTMLButtonElement;
+    const plus = document.getElementById("servings-plus") as HTMLButtonElement;
+    let count = base;
+
+    const render = () => {
+      const factor = count / base;
+      const label = count === base ? original : `${count} ${unit}${count > 1 ? "s" : ""}`;
+      value.textContent = label;
+      badge.textContent = `Pour ${label}`;
+      note.hidden = count === base;
+      minus.disabled = count <= 1;
+      plus.disabled = count >= 50;
+      ingredientItems.forEach((item) => {
+        item.textContent = scaleText(item.dataset.ingredient!, factor, "ingredient");
+      });
+      stepItems.forEach((item, i) => {
+        item.textContent = scaleText(originalSteps[i], factor, "step");
+      });
+    };
+
+    minus.addEventListener("click", () => { count -= 1; render(); });
+    plus.addEventListener("click", () => { count += 1; render(); });
+    document.getElementById("servings-reset")!.addEventListener("click", () => { count = base; render(); });
+    render();
+  }
+
+  const copyButton = document.getElementById("copy-ingredients") as HTMLButtonElement;
+  let copyTimer: ReturnType<typeof setTimeout> | undefined;
+  copyButton.addEventListener("click", async () => {
+    // Une ligne par ingrédient, sans titres ni puces : chaque ligne devient un article de la liste.
+    const list = ingredientItems.map((item) => item.textContent!.trim()).join("\n");
+    let copied = true;
+    try {
+      await navigator.clipboard.writeText(list);
+    } catch {
+      const area = document.createElement("textarea");
+      area.value = list;
+      document.body.append(area);
+      area.select();
+      copied = document.execCommand("copy");
+      area.remove();
+    }
+    copyButton.textContent = copied ? "Liste copiée !" : "Copie impossible";
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => (copyButton.textContent = "Copier la liste"), 2000);
+  });
+
   const menuControl = document.querySelector<HTMLElement>(".recipe-menu-control");
   const menuToggle = document.getElementById("recipe-menu-toggle") as HTMLButtonElement | null;
   const menu = document.getElementById("recipe-menu") as HTMLElement | null;

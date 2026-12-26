@@ -10,15 +10,18 @@ cook_time: 40 min
 notes: 'Source : Papilleetpupilles | Note : 5/5'
 source: 'Papilleetpupilles'
 ingredients:
-- 2 pâtes feuilletée 350 g de blancs de poulet
+- "2 pâtes feuilletées"
+- "350 g de blancs de poulet"
 - 2 cas d’huile d’olive
 - 1 pincée de sel
 - 25 g de beurre
 - 1 gros oignon (200 g)
 - 150 g de champignons de Paris coupés en lamelles
 - 25 g de farine
-- 150 ml de bouillon de volaille 150 ml de lait 1/2 écrémé
-- 2 cas de moutarde forte 1 cuillère à café de thym
+- "150 ml de bouillon de volaille"
+- "150 ml de lait demi-écrémé"
+- "2 cas de moutarde forte"
+- "1 cuillère à café de thym"
 steps:
 - Versez l’huile d’olive dans une sauteuse, faites chauffer et faites revenir les cubes de poulet assez vif. Réservez.
 - Dans la même sauteuse, ajoutez les champignons coupés en lamelles. Faites revenir à feu vif également 7 à 8 minutes à feu vif avec une pincée de sel. Réservez.

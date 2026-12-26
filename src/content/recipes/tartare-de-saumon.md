@@ -10,11 +10,13 @@ notes: 'Source : La maison du Bassin | Note : 4/5 | 25 min | Temps de repos : 3 
 source: 'La maison du Bassin'
 ingredients:
 - saumon - 600g
-- 2 avocats 2 citrons
+- "2 avocats"
+- "2 citrons"
 - 3 cas d’huile d'olive
 - 3 cas de vinaigre de vin
 - Ciboulette
-- Sel et poivre CHANTILLY
+- "Sel et poivre"
+- "CHANTILLY"
 - 25 cl crème fleurette entière
 - Zeste de citron
 - Sel

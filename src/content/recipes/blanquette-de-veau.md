@@ -10,12 +10,16 @@ cook_time: '~ 1 h 30'
 notes: 'Source : Françoise Bernard | Note : 4/5 | 1h 30min'
 source: 'Françoise Bernard'
 ingredients:
-- 1 kg tendron de veau en morceau 1/2 citron
+- "1 kg de tendron de veau en morceaux"
+- "1/2 citron"
 - 1 carotte
 - 1 oignon
 - 1 clou de girofle
 - 1 bouquet garni (persil, thym, laurier)
-- Champignonsselpoivre noir        SAUCE
+- "Champignons"
+- "Sel"
+- "Poivre noir"
+- "SAUCE"
 - 30g beurre ou margarine
 - 30g farine (1 cuillerée à soupe bombée)
 - ½ litre bouillon de cuisson de veau
