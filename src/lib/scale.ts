@@ -14,7 +14,7 @@ const DIMENSION = new RegExp(String.raw`^\s*(?:cm|mm)${END}`);
 
 // Dans les étapes, seuls les nombres suivis d'une de ces unités sont recalculés.
 const STEP_UNIT = new RegExp(
-  String.raw`^\s*(?:(?:kg|g|gr|ml|cl|dl|l|litres?|c\.\s?à\.?\s?(?:soupe|café|s|c)|cà[sc]|ca[sc]|cc|cups?|tablespoons?|teaspoons?|verres?|pincées?|sachets?|gousses?|jaunes|tablette|patties)${END}|(?:cuillères?|cuillerées?|cuil\.)\s?(?:à\s)?(?:soupe|café|s\.|c\.)|feuilles?\sde\sgélatine|blancs\sd|(?:gros\s)?(?:œufs?|oeufs?)${END})`,
+  String.raw`^\s*(?:(?:kg|g|gr|ml|cl|dl|l|litres?|c\.\s?à\.?\s?(?:soupe|café|s|c)|cà[sc]|ca[sc]|cc|cups?|tablespoons?|teaspoons?|verres?|pincées?|sachets?|gousses?|jaunes?|carottes?|oignons?|tablette|patties)${END}|(?:cuillères?|cuillerées?|cuil\.)\s?(?:à\s)?(?:soupe|café|s\.|c\.)|feuilles?\sde\sgélatine|blancs\sd|(?:gros\s)?(?:œufs?|oeufs?)${END})`,
   'i'
 );
 
@@ -28,7 +28,7 @@ const FRACTIONS: Record<string, number> = { '½': 0.5, '¼': 0.25, '¾': 0.75, '
 // Singulier / pluriel des mots qui suivent un nombre.
 const ADJECTIVES: [string, string][] = [
   ['petit', 'petits'], ['petite', 'petites'], ['gros', 'gros'], ['grosse', 'grosses'],
-  ['beau', 'beaux'], ['belle', 'belles'], ['large', 'large'],
+  ['beau', 'beaux'], ['belle', 'belles'], ['large', 'large'], ['bonne', 'bonnes'],
 ];
 const NOUNS: [string, string][] = [
   ['oignon', 'oignons'], ['gousse', 'gousses'], ['échalote', 'échalotes'], ['œuf', 'œufs'], ['oeuf', 'oeufs'],
@@ -42,12 +42,15 @@ const NOUNS: [string, string][] = [
   ['piment', 'piments'], ['poireau', 'poireaux'], ['blanc', 'blancs'], ['jaune', 'jaunes'], ['grappe', 'grappes'],
   ['souris', 'souris'], ['rôti', 'rôtis'], ['foie', 'foies'], ['poularde', 'poulardes'], ['épaule', 'épaules'],
   ['pack', 'packs'], ['litre', 'litres'], ['tête', 'têtes'], ['clou', 'clous'], ['biscotte', 'biscottes'],
-  ['crevette', 'crevettes'], ['pot', 'pots'], ['cube', 'cubes'], ['branche', 'branches'], ['demi', 'demis'],
+  ['crevette', 'crevettes'], ['pomme', 'pommes'], ['galette', 'galettes'], ['aubergine', 'aubergines'],
+  ['tige', 'tiges'], ['cuisse', 'cuisses'], ['aile', 'ailes'], ['quartier', 'quartiers'], ['dosette', 'dosettes'],
+  ['carré', 'carrés'], ['pamplemousse', 'pamplemousses'], ['pied', 'pieds'], ['camembert', 'camemberts'], ['yaourt', 'yaourts'], ['tasse', 'tasses'],
+  ['champignon', 'champignons'], ['bouquet', 'bouquets'], ['pavé', 'pavés'], ['gousse', 'gousses'], ['pot', 'pots'], ['cube', 'cubes'], ['branche', 'branches'], ['demi', 'demis'],
 ];
 // Adjectifs placés après le nom : « 2 bouquets garnis ».
 const AFTER_NOUN: [string, string][] = [
   ['garni', 'garnis'], ['jaune', 'jaunes'], ['rouge', 'rouges'], ['blanc', 'blancs'], ['entier', 'entiers'],
-  ['râpée', 'râpées'], ['moyenne', 'moyennes'], ['mignon', 'mignons'], ['feuilletée', 'feuilletées'],
+  ['râpée', 'râpées'], ['mûr', 'mûrs'], ['rose', 'roses'], ['moyenne', 'moyennes'], ['mignon', 'mignons'], ['feuilletée', 'feuilletées'],
 ];
 const ENGLISH: [string, string][] = [['cup', 'cups'], ['tablespoon', 'tablespoons'], ['teaspoon', 'teaspoons'], ['clove', 'cloves']];
 
@@ -148,7 +151,7 @@ export function scaleText(text: string, factor: number, mode: 'ingredient' | 'st
     if (/\($/.test(before) && /^\)/.test(after) && /^\d$/.test(found)) continue; // renvoi « (1) »
     if (NOT_A_QUANTITY.test(after)) continue;
     if (DIMENSION.test(after) && !(mode === 'ingredient' && start === 0)) continue;
-    if (mode === 'step' && (!STEP_UNIT.test(after) || /^[^.,;:]{0,60}par personne/.test(after))) continue;
+    if (mode === 'step' && (!STEP_UNIT.test(after) || /^[^.,;:]{0,60}par (?:personne|kilo)/.test(after))) continue;
     if (singleWithWeight && start === 0) continue;
 
     const values = [...toNumbers(first), ...(second ? toNumbers(second) : [])].map((n) => n * factor);
