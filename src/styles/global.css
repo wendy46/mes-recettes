@@ -1113,3 +1113,12 @@ main {
     display: none !important;
   }
 }
+
+/* Impression / PDF : ingrédients dans une colonne à gauche, préparation à droite */
+@media print {
+  .recipe-body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+}
