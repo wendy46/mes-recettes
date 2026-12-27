@@ -1,6 +1,6 @@
 ---
 title: "Tarte courgettes et burrata"
-category: "Tartes & Salades"
+category: "Tartes"
 subtitle: "au pesto et à l'huile de truffe"
 tags: ["vegetarien"]
 servings: "6 personnes"

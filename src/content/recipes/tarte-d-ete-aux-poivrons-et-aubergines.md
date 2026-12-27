@@ -1,6 +1,6 @@
 ---
 title: "Tarte d'été aux poivrons et aubergines"
-category: "Tartes & Salades"
+category: "Tartes"
 subtitle: "au chèvre, olives noires et romarin"
 tags: ["vegetarien"]
 servings: "6 personnes"

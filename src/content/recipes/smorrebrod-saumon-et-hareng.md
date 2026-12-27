@@ -1,6 +1,6 @@
 ---
 title: "Smørrebrød au saumon et au hareng fumé"
-category: "Entrées"
+category: "Snacks"
 subtitle: "avec concombre, radis & câpres"
 tags: ["poisson", "froid"]
 servings: "2 tartines"

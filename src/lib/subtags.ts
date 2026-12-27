@@ -15,11 +15,24 @@ export const SUBTAGS: Record<string, SubTag[]> = {
     { id: "froid", label: "Froid" },
     { id: "fetes", label: "Fêtes" },
   ],
-  "Tartes & Salades": [
+  "Salades": [
     { id: "vegetarien", label: "Végétarien" },
     { id: "poisson", label: "Poisson" },
     { id: "viande", label: "Viande" },
     { id: "rapide", label: "Rapide" },
+  ],
+  "Tartes": [
+    { id: "vegetarien", label: "Végétarien" },
+    { id: "poisson", label: "Poisson" },
+    { id: "viande", label: "Viande" },
+    { id: "rapide", label: "Rapide" },
+  ],
+  "Snacks": [
+    { id: "vegetarien", label: "Végétarien" },
+    { id: "poisson", label: "Poisson" },
+    { id: "viande", label: "Viande" },
+    { id: "rapide", label: "Rapide" },
+    { id: "froid", label: "Froid" },
   ],
   "Plats": [
     { id: "viande", label: "Viande" },

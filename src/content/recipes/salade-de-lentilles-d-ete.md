@@ -1,6 +1,6 @@
 ---
 title: "Salade de lentilles d'été"
-category: "Tartes & Salades"
+category: "Salades"
 subtitle: "saumon fumé, feta et œufs de truite"
 tags: ["poisson"]
 servings: "4 personnes"

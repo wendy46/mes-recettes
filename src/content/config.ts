@@ -4,7 +4,7 @@ const recipes = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
-    category: z.enum(['Entrées', 'Tartes & Salades', 'Plats', 'Desserts', 'Préparations']),
+    category: z.enum(['Entrées', 'Salades', 'Tartes', 'Snacks', 'Plats', 'Desserts', 'Préparations']),
     subtitle: z.string().optional(),
     tags: z.array(z.string()).default([]),
     servings: z.string().optional(),

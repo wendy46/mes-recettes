@@ -1,6 +1,6 @@
 ---
 title: Pizza au pesto, courgette et pêche
-category: Tartes & Salades
+category: "Snacks"
 subtitle: 'avec de la mozzarella, du basilic & du miel'
 tags: [vegetarien, rapide]
 date_added: '2026-08-18'

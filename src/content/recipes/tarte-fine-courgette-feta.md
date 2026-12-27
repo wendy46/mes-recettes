@@ -1,6 +1,6 @@
 ---
 title: Tarte fine courgette feta
-category: Tartes & Salades
+category: "Tartes"
 subtitle: 'avec du zaatar, du miel & de la moutarde'
 tags: [vegetarien]
 date_added: '2026-08-18'

@@ -1,6 +1,6 @@
 ---
 title: "Tarte au chèvre et au jambon"
-category: "Tartes & Salades"
+category: "Tartes"
 subtitle: "sur une béchamel"
 tags: ["viande"]
 servings: "6 personnes"

@@ -1,6 +1,6 @@
 ---
 title: Tarte croustillante féta & tomate
-category: Tartes & Salades
+category: "Tartes"
 subtitle: 'avec du filo, de la mozzarella & du miel'
 tags: [vegetarien]
 date_added: '2026-08-22T12:00:00'

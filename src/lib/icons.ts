@@ -12,7 +12,13 @@ export const ICONS = {
   entrees: svg(
     '<path d="M3 11h18a9 9 0 0 1-18 0Z"/><path d="M12 11V4"/><path d="M8.5 7 9.5 4"/><path d="M15.5 7 14.5 4"/>'
   ),
-  tartesSalades: svg(
+  salades: svg(
+    '<path d="M3 12h18a9 9 0 0 1-18 0Z"/><path d="M7 12c-1-3 1-6 5-6 0 3-2 5-5 6Z"/><path d="M13 12c0-3 2-5 6-5 0 3-2 5-6 5Z"/>'
+  ),
+  snacks: svg(
+    '<path d="M4 10a8 5 0 0 1 16 0Z"/><path d="M3 14h18"/><path d="M5 18h14a1 1 0 0 0 1-1H4a1 1 0 0 0 1 1Z"/>'
+  ),
+  tartes: svg(
     '<path d="M12 3v9l7.79 4.5A9 9 0 1 1 12 3Z"/><path d="M12 12 4.2 16.5"/>'
   ),
   plats: svg('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>'),

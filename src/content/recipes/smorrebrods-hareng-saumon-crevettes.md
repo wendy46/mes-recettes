@@ -1,6 +1,6 @@
 ---
 title: "Smørrebrøds au hareng, au saumon et aux crevettes"
-category: "Entrées"
+category: "Snacks"
 subtitle: "trois tartines danoises au pain de seigle"
 tags: ["poisson", "froid"]
 servings: "3 tartines"

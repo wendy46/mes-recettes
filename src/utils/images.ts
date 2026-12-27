@@ -4,7 +4,9 @@ import { fileURLToPath } from "node:url";
 // Maps a recipe category to its fallback photo in /public/images/categories/.
 const CATEGORY_FALLBACK_SLUG: Record<string, string> = {
   "Entrées": "entrees",
-  "Tartes & Salades": "tartes-salades",
+  "Salades": "tartes-salades",
+  "Tartes": "tartes-salades",
+  "Snacks": "tartes-salades",
   "Plats": "plats",
   "Desserts": "desserts",
   "Préparations": "preparations",

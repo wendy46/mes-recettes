@@ -1,6 +1,6 @@
 ---
 title: "Salade Vancouver"
-category: "Tartes & Salades"
+category: "Salades"
 subtitle: "poulet, avocat, bleu d'Auvergne et pécan"
 tags: ["viande"]
 servings: "4 personnes"

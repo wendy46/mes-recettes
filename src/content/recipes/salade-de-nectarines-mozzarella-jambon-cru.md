@@ -1,6 +1,6 @@
 ---
 title: "Salade de nectarines, mozzarella et jambon cru"
-category: "Tartes & Salades"
+category: "Salades"
 subtitle: "nectarines grillées et paprika"
 tags: ["viande"]
 servings: "4 personnes"

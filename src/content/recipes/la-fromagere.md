@@ -1,8 +1,8 @@
 ---
 title: "La Fromagère"
-category: "Entrées"
+category: "Snacks"
 subtitle: "tartines burrata, jambon sec & pistaches"
-tags: ["froid"]
+tags: ["viande", "froid"]
 servings: "6 personnes"
 prep_time: "5 min"
 cook_time: "1 min"

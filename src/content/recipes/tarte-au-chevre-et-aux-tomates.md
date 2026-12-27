@@ -1,6 +1,6 @@
 ---
 title: "Tarte au chèvre et aux tomates"
-category: "Tartes & Salades"
+category: "Tartes"
 subtitle: "à la moutarde et au basilic"
 tags: ["vegetarien"]
 servings: "6 personnes"

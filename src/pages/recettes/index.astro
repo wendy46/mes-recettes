@@ -60,7 +60,7 @@ const recipes = (await getCollection("recipes")).sort(
   const cards = Array.from(document.querySelectorAll<HTMLElement>(".recipe-card"));
 
   // Same category order as the filter pills, used to group the "Catégorie" sort.
-  const categoryOrder = ["Entrées", "Tartes & Salades", "Plats", "Desserts", "Préparations"];
+  const categoryOrder = ["Entrées", "Salades", "Tartes", "Snacks", "Plats", "Desserts", "Préparations"];
 
   // No category selected = every recipe is shown (there is no "Toutes" pill).
   let activeCategory: string | null = null;

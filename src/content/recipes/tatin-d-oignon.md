@@ -1,6 +1,6 @@
 ---
 title: "Tatin d'oignon"
-category: "Tartes & Salades"
+category: "Tartes"
 subtitle: "à la moutarde à l'ancienne"
 tags: ["vegetarien"]
 servings: "4 personnes"

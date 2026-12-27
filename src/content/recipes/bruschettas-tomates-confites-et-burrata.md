@@ -1,6 +1,6 @@
 ---
 title: "Bruschettas tomates marinées et burrata"
-category: "Entrées"
+category: "Snacks"
 subtitle: "avec des câpres à queue"
 tags: ["vegetarien"]
 servings: "6 personnes"

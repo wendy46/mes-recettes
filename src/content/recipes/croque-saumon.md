@@ -1,6 +1,6 @@
 ---
 title: "Croque saumon"
-category: "Plats"
+category: "Snacks"
 subtitle: "au chèvre frais & à l'avocat"
 tags: ["poisson", "rapide"]
 servings: "4 personnes"
