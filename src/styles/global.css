@@ -1075,14 +1075,14 @@ main {
 .copy-btn {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-end;
   width: 42px;
   height: 42px;
+  margin-left: auto;
   padding: 0;
   border: 0;
-  border-radius: 999px;
-  background: var(--color-ink);
-  color: #fff;
+  background: none;
+  color: var(--color-ink);
   cursor: pointer;
 }
 
