@@ -934,6 +934,7 @@ main {
   .site-nav {
     flex: 1 1 auto;
     order: 2;
+    justify-content: flex-end;
   }
 
   .nav-search {
