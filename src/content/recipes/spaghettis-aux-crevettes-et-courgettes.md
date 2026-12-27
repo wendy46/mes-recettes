@@ -1,0 +1,35 @@
+---
+title: "Spaghettis aux crevettes et courgettes"
+category: "Plats"
+subtitle: "au jus de carcasses et au parmesan"
+tags: ["poisson"]
+servings: "4 personnes"
+prep_time: "~ 30 min"
+cook_time: "~ 45 min"
+tip: "La fiche ne donnait pas les quantités de crevettes, pâtes, concentré, crème et parmesan : elles ont été complétées."
+date_added: '2026-12-27T13:00:00'
+ingredients:
+- "500 g de crevettes crues entières"
+- "320 g de spaghettis"
+- "1 courgette"
+- "2 échalotes"
+- "1 grosse gousse d'ail"
+- "1 pincée de curcuma"
+- "1 pincée de paprika"
+- "½ cube de bouillon de poule"
+- "1 cuillère à soupe de concentré de tomate"
+- "3 verres d'eau"
+- "20 cl de crème fraîche"
+- "60 g de parmesan râpé"
+- "Huile d'olive"
+- "Fines herbes"
+steps:
+- "Décortiquer les 500 g de crevettes et enlever l'intestin (fil noir). Garder les têtes et les carapaces."
+- "Émincer les 2 échalotes, hacher la gousse d'ail et couper la courgette en petits morceaux."
+- "Griller les crevettes 2 min dans un peu d'huile d'olive, puis les mettre de côté."
+- "Faire revenir les échalotes et l'ail, ajouter les carapaces de crevettes, 1 pincée de curcuma et 1 pincée de paprika."
+- "Ajouter le ½ cube de bouillon de poule, 1 cuillère à soupe de concentré de tomate et 3 verres d'eau. Laisser mijoter au moins 30 min."
+- "Verser le tout dans une passoire posée sur un plat creux pour récupérer le jus."
+- "Cuire les 320 g de spaghettis. Dans la poêle, faire revenir la courgette puis ajouter le jus."
+- "Ajouter les spaghettis, les crevettes, 20 cl de crème fraîche, les fines herbes et 60 g de parmesan."
+---

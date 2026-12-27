@@ -14,7 +14,7 @@ const DIMENSION = new RegExp(String.raw`^\s*(?:cm|mm)${END}`);
 
 // Dans les étapes, seuls les nombres suivis d'une de ces unités sont recalculés.
 const STEP_UNIT = new RegExp(
-  String.raw`^\s*(?:(?:kg|g|gr|ml|cl|dl|l|litres?|c\.\s?à\.?\s?(?:soupe|café|s|c)|cà[sc]|ca[sc]|cc|cups?|tablespoons?|teaspoons?|verres?|pincées?|sachets?|gousses?|jaunes?|carottes?|oignons?|tablette|patties)${END}|(?:cuillères?|cuillerées?|cuil\.)\s?(?:à\s)?(?:soupe|café|s\.|c\.)|feuilles?\sde\sgélatine|blancs\sd|(?:gros\s)?(?:œufs?|oeufs?)${END})`,
+  String.raw`^\s*(?:(?:kg|g|gr|ml|cl|dl|l|litres?|c\.\s?à\.?\s?(?:soupe|café|s|c)|cà[sc]|ca[sc]|cc|cups?|tablespoons?|teaspoons?|verres?|pincées?|sachets?|gousses?|jaunes?|carottes?|oignons?|avocats?|échalotes?|poivrons?|courgettes?|aubergines?|kiwis?|mangues?|tomates?|nectarines?|crottins?|magrets?|tranches?|bouchons?|blancs?\sde\spoulet|tablette|patties)${END}|(?:cuillères?|cuillerées?|cuil\.)\s?(?:à\s)?(?:soupe|café|s\.|c\.)|feuilles?\sde\sgélatine|blancs\sd|(?:gros\s)?(?:œufs?|oeufs?)${END})`,
   'i'
 );
 
@@ -45,12 +45,12 @@ const NOUNS: [string, string][] = [
   ['crevette', 'crevettes'], ['pomme', 'pommes'], ['galette', 'galettes'], ['aubergine', 'aubergines'],
   ['tige', 'tiges'], ['cuisse', 'cuisses'], ['aile', 'ailes'], ['quartier', 'quartiers'], ['dosette', 'dosettes'],
   ['carré', 'carrés'], ['pamplemousse', 'pamplemousses'], ['pied', 'pieds'], ['camembert', 'camemberts'], ['yaourt', 'yaourts'], ['tasse', 'tasses'],
-  ['champignon', 'champignons'], ['bouquet', 'bouquets'], ['pavé', 'pavés'], ['gousse', 'gousses'], ['pot', 'pots'], ['cube', 'cubes'], ['branche', 'branches'], ['demi', 'demis'],
+  ['champignon', 'champignons'], ['kiwi', 'kiwis'], ['mangue', 'mangues'], ['nectarine', 'nectarines'], ['crottin', 'crottins'], ['magret', 'magrets'], ['burrata', 'burratas'], ['salade', 'salades'], ['bûche', 'bûches'], ['bouchon', 'bouchons'], ['bouquet', 'bouquets'], ['pavé', 'pavés'], ['gousse', 'gousses'], ['pot', 'pots'], ['cube', 'cubes'], ['branche', 'branches'], ['demi', 'demis'],
 ];
 // Adjectifs placés après le nom : « 2 bouquets garnis ».
 const AFTER_NOUN: [string, string][] = [
   ['garni', 'garnis'], ['jaune', 'jaunes'], ['rouge', 'rouges'], ['blanc', 'blancs'], ['entier', 'entiers'],
-  ['râpée', 'râpées'], ['mûr', 'mûrs'], ['rose', 'roses'], ['moyenne', 'moyennes'], ['mignon', 'mignons'], ['feuilletée', 'feuilletées'],
+  ['râpée', 'râpées'], ['mûr', 'mûrs'], ['rose', 'roses'], ['moyenne', 'moyennes'], ['mignon', 'mignons'], ['feuilletée', 'feuilletées'], ['vert', 'verts'], ['carrée', 'carrées'],
 ];
 const ENGLISH: [string, string][] = [['cup', 'cups'], ['tablespoon', 'tablespoons'], ['teaspoon', 'teaspoons'], ['clove', 'cloves']];
 

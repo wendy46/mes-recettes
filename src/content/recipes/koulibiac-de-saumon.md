@@ -1,0 +1,36 @@
+---
+title: "Koulibiac de saumon"
+category: "Plats"
+subtitle: "en croûte feuilletée, sauce citron ciboulette"
+tags: ["poisson", "fetes"]
+servings: "8 personnes"
+prep_time: "40 min"
+cook_time: "40 min"
+date_added: '2026-12-27T13:30:00'
+ingredients:
+- "750 g de pâte feuilletée"
+- "600 g de saumon frais sans peau"
+- "250 g de riz basmati"
+- "400 g d'épinards en branches surgelés"
+- "16 œufs de caille"
+- "1 bouquet de persil plat"
+- "1 brin d'estragon"
+- "50 g de farine"
+- "20 g de beurre"
+- "1 jaune d'œuf"
+- "60 cl de crème liquide"
+- "1 citron"
+- "8 brins de ciboulette"
+- "Sel, poivre"
+steps:
+- "Mettre les 400 g d'épinards à décongeler. Cuire les 250 g de riz 10 min. Plonger les 16 œufs de caille 5 min dans l'eau bouillante et les écaler."
+- "Préchauffer le four à 210 °C (th. 7). Couvrir la plaque de papier sulfurisé beurré avec les 20 g de beurre."
+- "Égoutter les épinards pour en extraire l'eau et les hacher au couteau."
+- "Ciseler le persil et l'estragon et les mélanger au riz égoutté. Couper les 600 g de saumon en tranches."
+- "Couper les 750 g de pâte en 2. Sur le plan de travail fariné (50 g), étaler un morceau en rectangle de 25 x 35 cm et le poser sur la plaque."
+- "Disposer une couche de saumon en s'arrêtant à 1 cm des bords, couvrir d'épinards, répartir les œufs, couvrir de saumon puis de riz aux herbes. Saler et poivrer entre chaque couche."
+- "Étaler l'autre morceau de pâte plus finement et le découper en couvercle à la taille du koulibiac. Le poser et souder les bords en les pinçant."
+- "Découper des décors dans les chutes et les poser dessus. Badigeonner avec le jaune d'œuf battu avec un peu d'eau."
+- "Enfourner 30 min : le koulibiac doit être bien doré."
+- "Sauce : 5 min avant de servir, chauffer les 60 cl de crème, saler, poivrer, ajouter le jus de citron, fouetter et parsemer de ciboulette. Servir avec le koulibiac chaud."
+---
