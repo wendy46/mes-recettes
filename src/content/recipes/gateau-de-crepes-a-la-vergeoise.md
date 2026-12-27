@@ -6,6 +6,7 @@ tags: ["gateau", "cremeux"]
 servings: "~ 6 personnes"
 prep_time: "~ 45 min"
 cook_time: "~ 30 min"
+tip: "La page indiquait « poudre Moench » : elle a été comprise comme de la poudre à crème pâtissière."
 date_added: '2026-12-27T12:23:00'
 ingredients:
 - "175 g de vergeoise, plus un peu pour saupoudrer"

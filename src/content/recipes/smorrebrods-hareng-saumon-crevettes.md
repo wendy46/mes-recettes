@@ -29,6 +29,5 @@ steps:
 - "Faire cuire les pommes de terre « en robe des champs » dans de l'eau salée, puis les éplucher et les couper en rondelles."
 - "Tartine au hareng : beurrer une tranche de pain, disposer les rondelles de pommes de terre et les filets de hareng. Ajouter 10 g de câpres, les pickles d'oignon rouge et les pousses de fenouil."
 - "Tartine au saumon : beurrer une tranche de pain, étaler la sauce gravlax, ajouter les cornichons en tranches puis le saumon mariné. Parsemer d'aneth."
-- "Tartine aux crevettes : beurrer une tranche de pain. Mélanger les crevettes, la crème fraîche, la mayonnaise, 5 g de câpres, l'oignon rouge tranché et l'aneth haché. Répartir sur la tartine."
-- "Ajouter quelques lamelles de pomme, saler et poivrer."
+- "Tartine aux crevettes : beurrer une tranche de pain. Mélanger les crevettes, la crème fraîche, la mayonnaise, 5 g de câpres, l'oignon rouge tranché et l'aneth haché. Répartir sur la tartine, ajouter quelques lamelles de pomme, saler et poivrer."
 ---

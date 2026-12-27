@@ -20,5 +20,5 @@ steps:
 - "Déposer la moitié du saumon fumé et rouler délicatement."
 - "Enrouler dans une seconde galette, puis dans un film alimentaire en serrant légèrement. Renouveler avec les ingrédients restants."
 - "Laisser reposer environ 1 h au réfrigérateur."
-- "Ôter le film et découper en tronçons d'environ 2 cm. Servir en amuse-bouche ou en entrée avec une salade de fines herbes."
+- "Ôter le film et découper en tronçons d'environ 2 cm. Servir en amuse-bouche avec un verre de vin blanc, ou en entrée avec une salade de fines herbes assaisonnée de vinaigre balsamique."
 ---

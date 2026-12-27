@@ -7,7 +7,7 @@ servings: "4 personnes"
 prep_time: "50 min"
 cook_time: "18 h"
 source: "Michel Portos"
-tip: "Commencer deux jours avant : la viande repose 12 h puis cuit 18 h."
+tip: "Commencer deux jours avant : la viande repose 12 h puis cuit 18 h, et les billes de carotte marinent 12 h."
 date_added: '2026-12-27T12:16:00'
 ingredients:
 - "2 kg de plat de côtes"
@@ -40,7 +40,7 @@ steps:
 - "Rincer et éponger la viande. La disposer dans un plat avec la garniture aromatique, 100 g de fond de veau, le laurier, le girofle, le thym, l'orange et le poivre. Cuire 18 h à 80 °C (th. 2-3)."
 - "Laisser refroidir, tailler 4 pièces identiques et réserver."
 - "Sauce : mettre dans un faitout le vin, le pied de cochon, 1 kg de carottes, les échalotes, 100 g d'ail et les carrés de sucre. Réduire de moitié, ajouter 500 g de fond de veau, réduire à nouveau de moitié, passer au chinois et réduire encore d'un tiers."
-- "Garniture : détailler les carottes fanes en billes avec une cuillère parisienne et les laisser mariner avec 1 cuillère à moka de sel, 1 cuillère à café de sucre, le vinaigre et le gingembre râpé."
+- "Garniture : détailler les carottes fanes en billes avec une cuillère parisienne et les laisser mariner avec 1 cuillère à moka de sel, 1 cuillère à café de sucre, le vinaigre et le gingembre râpé pendant 12 h."
 - "Couper les oignons restants en rondelles, les tremper dans 20 cl de lait puis dans 50 g de farine, les frire et saler."
 - "Tagliatelles : cuire le persil 5 min à l'eau bouillante salée, égoutter, sécher et émincer. Pétrir avec 250 g de farine, les œufs, l'huile et une pincée de sel, puis passer à la machine à pâtes."
 - "Au moment de servir, cuire les tagliatelles 2 min. Dresser la viande, les billes de carotte, les tagliatelles et les oignons frits, puis napper de sauce."

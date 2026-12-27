@@ -6,7 +6,7 @@ tags: ["fruits"]
 servings: "8 personnes"
 prep_time: "25 min"
 cook_time: "45 à 50 min"
-tip: "Prévoir un plat à gratin."
+tip: "Prévoir un plat à gratin. La page s'arrête au milieu de la dernière phrase : la fin de la recette manque peut-être."
 date_added: '2026-12-27T12:24:00'
 ingredients:
 - "350 g de farine"

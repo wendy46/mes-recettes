@@ -4,8 +4,7 @@ category: "Plats"
 subtitle: "à la crème, croûtons de pain de mie"
 tags: ["viande"]
 servings: "4 personnes"
-prep_time: "~ 30 min"
-cook_time: "40 min"
+prep_time: "40 min, cuisson comprise"
 source: "J.P. Marion, L'Étrier (Libourne)"
 tip: "Faire dégorger et blanchir les ris quelques heures à l'avance."
 date_added: '2026-12-27T12:33:00'

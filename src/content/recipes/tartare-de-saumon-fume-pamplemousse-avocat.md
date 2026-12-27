@@ -12,7 +12,7 @@ ingredients:
 - "1 pamplemousse rose"
 - "2 cuillères à café de jus de pamplemousse"
 - "2 avocats mûrs"
-- "Quelques brins d'aneth"
+- "4 brins d'aneth, plus un peu pour décorer"
 - "1 cuillère à soupe de mayonnaise"
 - "2 poignées de roquette"
 - "1 cuillère à soupe de baies roses"
@@ -20,7 +20,7 @@ steps:
 - "Couper le saumon fumé en petits dés réguliers."
 - "Peler le pamplemousse à vif, détailler les suprêmes et les couper en petits morceaux en gardant le jus."
 - "Couper les avocats en petits dés et les arroser de jus de pamplemousse."
-- "Sauce : ciseler quelques brins d'aneth, les ajouter à la mayonnaise et au jus de pamplemousse restant."
+- "Sauce : ciseler les 4 brins d'aneth, les ajouter à la mayonnaise et au jus de pamplemousse restant."
 - "Ajouter les dés de saumon et d'avocat et le pamplemousse, mélanger délicatement. Placer au frais 1 à 3 h."
 - "Dresser dans des petits cercles, déposer sur un lit de roquette et parsemer de baies roses et d'aneth avant de servir."
 ---

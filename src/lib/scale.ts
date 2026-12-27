@@ -45,7 +45,7 @@ const NOUNS: [string, string][] = [
   ['crevette', 'crevettes'], ['pomme', 'pommes'], ['galette', 'galettes'], ['aubergine', 'aubergines'],
   ['tige', 'tiges'], ['cuisse', 'cuisses'], ['aile', 'ailes'], ['quartier', 'quartiers'], ['dosette', 'dosettes'],
   ['carré', 'carrés'], ['pamplemousse', 'pamplemousses'], ['pied', 'pieds'], ['camembert', 'camemberts'], ['yaourt', 'yaourts'], ['tasse', 'tasses'],
-  ['champignon', 'champignons'], ['kiwi', 'kiwis'], ['mangue', 'mangues'], ['nectarine', 'nectarines'], ['crottin', 'crottins'], ['magret', 'magrets'], ['burrata', 'burratas'], ['salade', 'salades'], ['bûche', 'bûches'], ['bouchon', 'bouchons'], ['bouquet', 'bouquets'], ['pavé', 'pavés'], ['gousse', 'gousses'], ['pot', 'pots'], ['cube', 'cubes'], ['branche', 'branches'], ['demi', 'demis'],
+  ['champignon', 'champignons'], ['kiwi', 'kiwis'], ['mangue', 'mangues'], ['nectarine', 'nectarines'], ['crottin', 'crottins'], ['magret', 'magrets'], ['burrata', 'burratas'], ['salade', 'salades'], ['bûche', 'bûches'], ['bouchon', 'bouchons'], ['bouquet', 'bouquets'], ['pavé', 'pavés'], ['gousse', 'gousses'], ['pot', 'pots'], ['cube', 'cubes'], ['branche', 'branches'], ['demi', 'demis'], ['sauce', 'sauces'],
 ];
 // Adjectifs placés après le nom : « 2 bouquets garnis ».
 const AFTER_NOUN: [string, string][] = [

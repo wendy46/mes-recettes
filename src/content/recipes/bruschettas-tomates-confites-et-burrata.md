@@ -1,5 +1,5 @@
 ---
-title: "Bruschettas tomates confites et burrata"
+title: "Bruschettas tomates marinées et burrata"
 category: "Entrées"
 subtitle: "avec des câpres à queue"
 tags: ["vegetarien"]
@@ -12,7 +12,7 @@ ingredients:
 - "6 tranches de pain de campagne (environ 1,5 cm d'épaisseur)"
 - "30 quartiers de tomates confites"
 - "300 g de burrata"
-- "2 gousses d'ail"
+- "2 gousses d'ail nouveau"
 - "2 cuillères à soupe de câpres à queue"
 - "2 cuillères à soupe d'huile d'olive"
 - "Poivre noir du moulin"

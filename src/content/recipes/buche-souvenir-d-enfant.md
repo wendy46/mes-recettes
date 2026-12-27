@@ -30,7 +30,7 @@ steps:
 - "Biscuit : mélanger 90 g de poudre d'amandes et 90 g de sucre glace. Ajouter petit à petit 2 jaunes d'œufs et 2 œufs entiers en fouettant. Monter les 4 blancs d'œufs en neige en ajoutant progressivement 60 g de sucre. Mélanger le tout et ajouter 70 g de farine."
 - "Étaler sur 1 cm d'épaisseur sur une plaque couverte de papier sulfurisé et cuire 15 min à 160 °C."
 - "Ganache : porter 100 g de crème à ébullition, la verser sur 100 g de chocolat râpé, lisser et réserver."
-- "Crème pâtissière : faire bouillir 125 g de lait avec la vanille et 30 g de beurre. Mélanger 35 g de sucre, 10 g de Maïzena et 2 jaunes d'œufs, délayer avec un peu de lait chaud, puis cuire le tout en remuant doucement au fouet. Laisser refroidir."
+- "Crème pâtissière : faire bouillir 125 g de lait avec la vanille et 30 g de beurre. Mélanger 35 g de sucre, 10 g de Maïzena et 2 jaunes d'œufs, délayer avec 30 g du lait chaud, puis cuire le tout en remuant doucement au fouet. Laisser refroidir."
 - "Crème pralinée : travailler 150 g de beurre en pommade, ajouter 100 g de praliné et 100 g de noisettes concassées. Fouetter pour bien monter, puis incorporer la crème pâtissière en 2 à 3 fois."
 - "Garnir le moule de papier sulfurisé. Retourner le biscuit, l'imbiber de café au pinceau, étaler la crème pralinée et parsemer de noisettes concassées."
 - "Rouler sans trop serrer, déposer dans le moule et réfrigérer 4 à 5 heures."

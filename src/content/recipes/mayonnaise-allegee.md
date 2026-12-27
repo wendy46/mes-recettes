@@ -10,7 +10,7 @@ ingredients:
 - "1 yaourt nature 0 %"
 - "½ citron (le jus)"
 - "1 cuillère à soupe de moutarde"
-- "1 cuillère à soupe d'huile"
+- "1 cuillère à soupe d'huile Restrical"
 - "1 jaune d'œuf dur"
 - "Sel et poivre"
 steps:
