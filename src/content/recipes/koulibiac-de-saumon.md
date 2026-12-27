@@ -32,5 +32,5 @@ steps:
 - "Étaler l'autre morceau de pâte plus finement et le découper en couvercle à la taille du koulibiac. Le poser et souder les bords en les pinçant."
 - "Découper des décors dans les chutes et les poser dessus. Badigeonner avec le jaune d'œuf battu avec un peu d'eau."
 - "Enfourner 30 min : le koulibiac doit être bien doré."
-- "Sauce : 5 min avant de servir, chauffer les 60 cl de crème, saler, poivrer, ajouter le jus de citron, fouetter et parsemer de ciboulette. Servir avec le koulibiac chaud."
+- "Sauce : 5 min avant de servir, chauffer les 60 cl de crème, saler, poivrer, ajouter le jus de citron, fouetter et parsemer de ciboulette. Servir avec le koulibiac chaud, dans une saucière préchauffée."
 ---

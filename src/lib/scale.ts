@@ -2,7 +2,7 @@
 // Les temps, températures, dimensions et pourcentages ne sont jamais modifiés.
 
 const NUM = String.raw`(?:\d+\s+\d\/\d|\d+\s?[½¼¾⅓⅔]|\d+\/\d+|[½¼¾⅓⅔]|\d+(?:[.,]\d+)?)`;
-const QUANTITY = new RegExp(String.raw`(${NUM})(?:(\s?à\s|\s?-\s?)(${NUM}))?`, 'g');
+const QUANTITY = new RegExp(String.raw`(${NUM})(?:(\s?à\s|\s?-\s?|\sou\s)(${NUM}))?`, 'g');
 const END = '(?![a-zà-ÿœ])';
 
 // Ce qui suit un nombre qui n'est pas une quantité.

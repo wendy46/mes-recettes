@@ -6,6 +6,7 @@ tags: ["poisson"]
 servings: "6 à 8 personnes"
 prep_time: "20 min"
 cook_time: "15 min"
+tip: "La fiche ne précisait pas la quantité de crème liquide : 20 cl est une estimation."
 date_added: '2026-12-27T13:14:00'
 ingredients:
 - "500 g de farine"

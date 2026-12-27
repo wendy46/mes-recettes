@@ -23,7 +23,7 @@ ingredients:
 steps:
 - "Préchauffer le four th. 6 (180 °C). Beurrer et fariner un plat."
 - "Pâte :"
-- "Mélanger 5 cuillères à soupe de farine (60 g), 4 cuillères à soupe de sucre (60 g), 3 cuillères à soupe de lait (60 g), 2 cuillères à soupe d'huile, 1 œuf, une pincée de sel et la levure."
+- "Mélanger 5 cuillères à soupe de farine (60 g), 4 cuillères à soupe de sucre (60 g), 3 cuillères à soupe de lait (60 g), 2 cuillères à soupe d'huile, 1 œuf, une pincée de sel et ½ paquet de levure."
 - "Éplucher les pommes, les couper en quartiers, les disposer dans le plat et les couvrir avec la préparation."
 - "Cuire 20 à 25 min."
 - "Crème :"

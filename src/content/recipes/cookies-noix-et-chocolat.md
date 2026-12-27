@@ -6,7 +6,7 @@ tags: ["chocolat"]
 servings: "20 à 25 cookies"
 prep_time: "~ 20 min"
 cook_time: "5 à 8 min"
-tip: "Variante de Marie : 80 g de sucre blanc et du beurre salé."
+tip: "Variante de Marie : 180 g de sucre blanc et du beurre salé."
 date_added: '2026-12-27T13:11:00'
 ingredients:
 - "120 g de beurre mou"

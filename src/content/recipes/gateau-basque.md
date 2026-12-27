@@ -6,7 +6,7 @@ tags: ["gateau"]
 servings: "32 personnes (environ 4 gâteaux)"
 prep_time: "~ 45 min"
 cook_time: "~ 40 min"
-tip: "La fiche ne donnait que la pâte : la garniture, le montage et la cuisson ont été complétés."
+tip: "La fiche ne donnait que la pâte : la garniture, le montage, le repos au froid et la cuisson ont été complétés."
 date_added: '2026-12-27T13:08:00'
 ingredients:
 - "1 kg de farine"
