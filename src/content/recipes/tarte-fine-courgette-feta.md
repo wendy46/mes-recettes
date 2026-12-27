@@ -14,6 +14,7 @@ ingredients:
 - "1 yaourt nature ou de la ricotta"
 - "Moutarde à l'ancienne"
 - "Feta"
+- "Pignons de pin"
 - "Miel"
 - 1 cas d’huile d’olive
 - "Zaatar"
