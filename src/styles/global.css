@@ -1073,16 +1073,26 @@ main {
 }
 
 .copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
   height: 42px;
-  padding: 0 1.1rem;
+  padding: 0;
   border: 0;
   border-radius: 999px;
   background: var(--color-ink);
   color: #fff;
-  font: inherit;
-  font-size: 0.9rem;
-  font-weight: 600;
   cursor: pointer;
+}
+
+.copy-btn .copied-icon,
+.copy-btn.is-copied .copy-icon {
+  display: none;
+}
+
+.copy-btn.is-copied .copied-icon {
+  display: block;
 }
 
 .servings-note {
