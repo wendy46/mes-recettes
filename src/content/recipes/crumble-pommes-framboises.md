@@ -6,7 +6,7 @@ tags: ["fruits"]
 servings: "6 personnes"
 prep_time: "~ 25 min"
 cook_time: "25 à 30 min"
-source: "Maminou"
+source: "Marinou"
 tip: "Variante rhubarbe : moitié pommes, moitié rhubarbe. Cuire la rhubarbe en dés avec 150 à 200 g de sucre, sans jus de citron."
 date_added: '2026-12-27T13:31:00'
 ingredients:

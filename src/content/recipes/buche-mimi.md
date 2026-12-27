@@ -1,5 +1,5 @@
 ---
-title: Buche Mimi
+title: Bûche Mimi
 category: Desserts
 subtitle: 'avec une crème moka & de l''extrait de café'
 tags: [fetes, gateau]
@@ -9,24 +9,28 @@ prep_time: '~ 45 min'
 cook_time: '~ 10 min'
 notes: 'Source : Mimi | Note : 3/5 | 30 min'
 source: 'Mimi'
+tip: "La fiche ne donnait pas la quantité de sucre glace ni d'extrait de café : elles ont été estimées, à goûter."
 ingredients:
-- 3 oeufs
-- 100g de sucre semoule
-- 100g de farine
-- 30 de matière grasse
+- "5 œufs (3 entiers et 2 jaunes)"
+- "100 g de sucre semoule"
+- "60 g de sucre glace, plus un peu pour le torchon"
+- "100 g de farine"
 - "½ paquet de levure"
-- "CRÈME MOKA"
-- 125g de beurre fin
-- 2 jaunes d’oeufs
-- Sucre glace
-- Extrait de café
+- "125 g de beurre fin"
+- "30 g de matière grasse"
+- "½ à 1 cuillère à café d'extrait de café"
 steps:
-- Blanchir les jaunes d’oeufs. Battre les blancs en neige ferme. Incorporez les blancs avec les jaunes, un peu à la fois en soulevant la pâte.
-- Mélangez la levure à la farine. Ajoutez la farine aux oeufs toujours en soulevant la pâte.
-- Ajoutez la matière grasse fondue légèrement et refroidie.
-- Préchauffez le four à 210 (th 7). Graissez un moule à gâteau roulé. Le fariner légèrement.
-- Cuire le gâteau 7 / 8 min.
-- Saupoudrez légèrement un torchon de sucre glace ou de sucre semoule. Démouler le gâteau. Le rouler et le laisser refroidir.
-- Mélanger les ingrédients pour faire la crème. Dérouler le gâteau refroidi sans le mettre à plat. Garnir l’intérieur de crème.
-- Le rouler.
+- "Gâteau :"
+- "Préchauffer le four à 210 °C (th. 7). Graisser un moule à gâteau roulé et le fariner légèrement."
+- "Séparer 3 œufs. Travailler les 3 jaunes avec les 100 g de sucre semoule, puis battre les blancs en neige ferme."
+- "Incorporer les blancs aux jaunes un peu à la fois, en soulevant la pâte."
+- "Mélanger la levure aux 100 g de farine et les ajouter, toujours en soulevant la pâte."
+- "Ajouter les 30 g de matière grasse, fondue légèrement et refroidie, puis verser la pâte dans le moule."
+- "Cuire 7 à 8 min."
+- "Saupoudrer légèrement un torchon de sucre glace ou de sucre semoule. Démouler le gâteau dessus, le rouler vivement et le laisser refroidir."
+- "Crème moka :"
+- "Travailler les 125 g de beurre, ajouter les 2 jaunes l'un après l'autre, puis les 60 g de sucre glace un peu à la fois."
+- "Ajouter ½ à 1 cuillère à café d'extrait de café."
+- "Montage :"
+- "Quand le gâteau est bien froid, le dérouler sans le mettre à plat (il casserait), garnir l'intérieur de crème et le rouler."
 ---
