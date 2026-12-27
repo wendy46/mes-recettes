@@ -1,11 +1,11 @@
 ---
-title: "Vacherin de Tata Zette"
+title: "Vacherin de Tante Zette"
 category: "Desserts"
 subtitle: "glacé aux meringues"
 tags: ["cremeux", "fetes"]
 servings: "8 personnes"
 prep_time: "~ 20 min"
-source: "Tata Zette"
+source: "Tante Zette"
 tip: "La fiche ne donnait pas la durée de congélation : 6 heures est une estimation."
 date_added: '2026-12-27T13:04:00'
 ingredients:
