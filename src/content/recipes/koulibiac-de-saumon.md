@@ -2,7 +2,7 @@
 title: "Koulibiac de saumon"
 category: "Plats"
 subtitle: "en croûte feuilletée, sauce citron ciboulette"
-tags: ["poisson", "fetes"]
+tags: ["poisson"]
 servings: "8 personnes"
 prep_time: "40 min"
 cook_time: "40 min"

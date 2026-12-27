@@ -21,7 +21,7 @@ ingredients:
 - Huile d'olive
 - Sel, poivre et piment d'Espelette
 steps:
-- Cuire les feuilles de lasagne fraîches à l'eau bouillante, les refroidir sur un linge propre ou une planche — elles doivent rester al dente.
+- Cuire les feuilles de lasagne fraîches à l'eau bouillante, les refroidir sur un linge propre ou une planche, elles doivent rester al dente.
 - Cuire les courgettes coupées en dés dans l'huile d'olive, assaisonner et réserver.
 - Mixer les dés de courgette cuits avec la ricotta, le pesto, un filet d'huile d'olive et les épices pour faire la sauce.
 - Garnir les feuilles de sauce, de courgette grillée, de coppa, de mozzarella et de tomates cerises.

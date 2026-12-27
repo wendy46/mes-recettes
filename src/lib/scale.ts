@@ -14,7 +14,7 @@ const DIMENSION = new RegExp(String.raw`^\s*(?:cm|mm)${END}`);
 
 // Dans les étapes, seuls les nombres suivis d'une de ces unités sont recalculés.
 const STEP_UNIT = new RegExp(
-  String.raw`^\s*(?:(?:kg|g|gr|ml|cl|dl|l|litres?|c\.\s?à\.?\s?(?:soupe|café|s|c)|cà[sc]|ca[sc]|cc|cups?|tablespoons?|teaspoons?|verres?|pincées?|sachets?|gousses?|jaunes?|carottes?|oignons?|avocats?|échalotes?|poivrons?|courgettes?|aubergines?|kiwis?|mangues?|tomates?|nectarines?|crottins?|magrets?|tranches?|bouchons?|blancs?\sde\spoulet|tablette|patties)${END}|(?:cuillères?|cuillerées?|cuil\.)\s?(?:à\s)?(?:soupe|café|s\.|c\.)|feuilles?\sde\sgélatine|blancs\sd|(?:gros\s)?(?:œufs?|oeufs?)${END})`,
+  String.raw`^\s*(?:(?:kg|g|gr|ml|cl|dl|l|litres?|c\.\s?à\.?\s?(?:soupe|café|s|c)|cà[sc]|ca[sc]|cc|cups?|tablespoons?|teaspoons?|verres?|pincées?|sachets?|gousses?|jaunes?|carottes?|oignons?|avocats?|échalotes?|poivrons?|courgettes?|aubergines?|kiwis?|mangues?|tomates?|nectarines?|crottins?|magrets?|tranches?|bouchons?|blancs?|cubes?\sde\sbouillon|tablette|patties)${END}|(?:cuillères?|cuillerées?|cuil\.)\s?(?:à\s)?(?:soupe|café|s\.|c\.)|feuilles?\sde\sgélatine|blancs\sd|(?:gros\s)?(?:œufs?|oeufs?)${END})`,
   'i'
 );
 
