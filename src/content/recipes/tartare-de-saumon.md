@@ -8,6 +8,7 @@ servings: 8 personnes
 prep_time: '~ 25 min'
 notes: 'Source : La maison du Bassin | Note : 4/5 | 25 min | Temps de repos : 3 jours'
 source: 'La maison du Bassin'
+tip: "Se sert aussi en verrines : l'avocat, puis le saumon, puis la chantilly citronnée. Variante avec de l'huile de noix."
 ingredients:
 - saumon - 600g
 - "2 avocats"
